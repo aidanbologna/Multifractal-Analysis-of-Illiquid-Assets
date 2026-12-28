@@ -1,0 +1,101 @@
+folder,ticker,company,suggested_label,median_market_cap_musd,market_cap_30Mar2026_musd,status_31Mar2022,exchange,country,month_ends_with_a_cap,month_ends_as_SPAC,month_ends_off_exchange,first_price,last_price,prices,missing_days,zero_return_share,note
+Nano,AAME,Atlantic American Corporation Common Stock,nano-cap,47.7,51.6,micro,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,987,15,0.0872,
+Nano,ALGS,Aligos Therapeutics Inc. Common Stock,nano-cap,49.8,40.6,micro,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.04,
+Nano,AMPG,Amplitech Group Inc. Common Stock,nano-cap,21.8,44.6,nano,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.05,
+Nano,APT,Alpha Pro Tech Ltd. Common Stock,micro-cap,53.6,46.4,micro,NYSE American,Canada,49,0,0,2022-03-31,2026-03-30,1002,0,0.0589,
+Nano,AXIL,AXIL Brands Inc. Common Stock,nano-cap,43.5,47.6,not on an exchange,NYSE American,(blank),26,0,23,2022-03-31,2026-03-30,962,40,0.077,Off the exchanges until Feb 2024
+Nano,BEAT,Heartbeam Inc. Common Stock,micro-cap,52.0,46.0,nano,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.0659,
+Nano,BENF,Beneficient Class A Common Stock,drop: was a SPAC,8.0,46.5,SPAC,Nasdaq,United States,31,15,0,2022-03-31,2026-03-30,922,80,0.0836,"In the April zip, not in the current folder; SPAC until June 2023"
+Nano,BRAG,Bragg Gaming Group Inc. Common Shares,micro-cap,102.3,42.7,micro,Nasdaq,Canada,49,0,0,2022-03-31,2026-03-30,1002,0,0.045,
+Nano,BRFH,Barfresh Food Group Inc. Common Stock,nano-cap,41.9,42.5,micro,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,963,39,0.0759,
+Nano,BWEN,Broadwind Inc. Common Stock,micro-cap,51.3,45.9,nano,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.048,
+Nano,CNVS,Cineverse Corp. Class A Common Stock,micro-cap,57.9,49.0,micro,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.049,
+Nano,CPIX,Cumberland Pharmaceuticals Inc. Common Stock,nano-cap,32.4,49.5,nano,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1000,2,0.0841,
+Nano,CTM,Castellum Inc. Common Stock,nano-cap,40.6,51.1,not on an exchange,NYSE American,(blank),42,0,7,2022-03-31,2026-03-30,997,5,0.0432,Off the exchanges until Oct 2022
+Nano,DSWL,Deswell Industries Inc. Common Shares,nano-cap,42.4,48.8,micro,Nasdaq,Macau,49,0,0,2022-03-31,2026-03-30,984,18,0.1109,
+Nano,ECOR,electroCore Inc. Common Stock,nano-cap,37.2,45.6,nano,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.02,
+Nano,EDSA,Edesa Biotech Inc. Common Shares,nano-cap,14.6,44.5,nano,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.0539,
+Nano,ELUT,Elutia Inc. Class A Common Stock,micro-cap,78.4,44.9,micro,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,986,16,0.0447,
+Nano,ENTX,Entera Bio Ltd. Ordinary Shares,micro-cap,50.9,45.9,micro,Nasdaq,Israel,49,0,0,2022-03-31,2026-03-30,1002,0,0.0659,
+Nano,FKWL,Franklin Wireless Corp. Common Stock,nano-cap,46.6,44.0,nano,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,997,5,0.0894,
+Nano,GLBS,Globus Maritime Limited Common Stock,nano-cap,31.6,42.1,nano,Nasdaq,Greece,49,0,0,2022-03-31,2026-03-30,1002,0,0.1059,
+Nano,HGBL,Heritage Global Inc. Common Stock,micro-cap,77.7,46.9,nano,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.0819,
+Nano,IMMP,Immutep Limited American Depositary Shares,micro-cap,260.4,51.5,micro,Nasdaq,Australia,49,0,0,2022-03-31,2026-03-30,993,9,0.0645,
+Nano,INKT,MiNK Therapeutics Inc. Common Stock,nano-cap,49.3,88.9,micro,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1001,1,0.04,
+Nano,LINK,Interlink Electronics Inc. Common Stock,micro-cap,59.8,43.3,micro,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,963,39,0.0509,
+Nano,LSTA,Lisata Therapeutics Inc. Common Stock,nano-cap,24.7,45.3,nano,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1001,1,0.071,"Takeover bid from 20 Jan 2026. Kept whole, because the price kept moving normally"
+Nano,MDAI,Spectral AI Inc. Class A Common Stock,drop: was a SPAC,35.7,46.5,SPAC,Nasdaq,United States,25,17,1,2022-03-31,2026-03-30,921,81,0.0946,SPAC until its merger; company prices start 2023-09-12
+Nano,MGLD,The Marygold Companies Inc. Common Stock,nano-cap,48.8,48.8,micro,NYSE American,(blank),49,0,0,2022-03-31,2026-03-30,950,52,0.1043,
+Nano,NTRB,Nutriband Inc. Common Stock,nano-cap,36.1,42.1,nano,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,997,5,0.0331,
+Nano,NTRP,NextTrip Inc. Common Stock,nano-cap,4.0,42.2,nano,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,997,5,0.0361,
+Nano,OFS,OFS Capital Corporation Common Stock,drop: investment fund,124.7,42.9,micro,Nasdaq,United States,48,0,0,2022-03-31,2026-03-30,1002,0,0.047,Investment fund (BDC)
+Nano,OMEX,Odyssey Marine Exploration Inc. Common Stock,micro-cap,70.3,42.8,micro,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.037,
+Nano,PETS,PetMed Express Inc. Common Stock,micro-cap,103.7,47.3,over300,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.022,
+Nano,POCI,Precision Optics Corporation Inc. Common stock,nano-cap,34.2,32.5,not on an exchange,Nasdaq,United States,40,0,8,2022-03-31,2026-03-30,915,87,0.0744,Off the exchanges until Nov 2022
+Nano,PRPO,Precipio Inc.  Common Stock,nano-cap,14.3,41.9,nano,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,991,11,0.0364,
+Nano,PXS,Pyxis Tankers Inc. Common Stock,nano-cap,44.7,44.7,nano,Nasdaq,Greece,49,0,0,2022-03-31,2026-03-30,1002,0,0.0659,
+Nano,RLYB,Rallybio Corporation Common Stock,micro-cap,70.0,42.5,micro,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.033,
+Nano,RNXT,RenovoRx Inc. Common Stock,nano-cap,24.5,39.2,nano,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.0619,
+Nano,SACH,Sachem Capital Corp. Common Shares,micro-cap,136.1,48.4,micro,NYSE American,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.0979,Mortgage REIT
+Nano,SCWO,374Water Inc. Common Stock,micro-cap,166.5,46.5,not on an exchange,Nasdaq,United States,46,0,3,2022-03-31,2026-03-30,1002,0,0.0539,Off the exchanges until June 2022
+Nano,STG,Sunlands Technology Group American Depositary Shares representing Class A ordinary shares,micro-cap,79.7,49.3,micro,NYSE,(blank),49,0,0,2022-03-31,2026-03-30,957,45,0.0387,
+Nano,TRT,Trio-Tech International Common Stock,nano-cap,23.7,48.5,nano,NYSE American,United States,49,0,0,2022-03-31,2026-03-30,991,11,0.0848,
+Nano,USEG,U.S. Energy Corp. Common Stock (DE),nano-cap,41.5,42.0,micro,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.1009,
+Nano,WKEY,WISeKey International Holding Ltd American Depositary Shares,nano-cap,34.3,49.7,micro,Nasdaq,Switzerland,49,0,0,2022-03-31,2026-03-30,1002,0,0.043,
+Nano,WYY,WidePoint Corporation Common Stock,nano-cap,28.6,45.9,nano,NYSE American,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.0539,
+Nano,XBP,XBP Global Holdings Inc. Common Stock,drop: was a SPAC,49.3,47.0,SPAC,Nasdaq,United States,28,20,1,2022-03-31,2026-03-30,866,136,0.1121,SPAC until its merger; company prices start 2023-11-30
+Micro,AMCX,AMC Networks Inc. Class A Common Stock,small-cap (above $300M),512.5,284.5,over300,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.021,
+Micro,AMRN,Amarin Corporation plc,small-cap (above $300M),347.7,284.1,over300,Nasdaq,Ireland,49,0,0,2022-03-31,2026-03-30,1002,0,0.035,
+Micro,ASLE,AerSale Corporation Common Stock,small-cap (above $300M),443.3,285.3,over300,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.02,
+Micro,ASPN,Aspen Aerogels Inc. Common Stock,small-cap (above $300M),603.8,262.6,over300,NYSE,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.014,
+Micro,BKTI,BK Technologies Corporation Common Stock,micro-cap,51.5,277.4,nano,NYSE American,United States,49,0,0,2022-03-31,2026-03-30,1000,2,0.023,
+Micro,BNED,Barnes & Noble Education Inc Common Stock,micro-cap,150.9,295.6,micro,NYSE,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.03,
+Micro,CABA,Cabaletta Bio Inc. Common Stock,micro-cap,228.7,275.0,micro,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.035,
+Micro,CIX,CompX International Inc. Common Stock,micro-cap,287.1,288.9,micro,NYSE American,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.017,Three special dividends corrected in cleaning
+Micro,COSO,CoastalSouth Bancshares Inc. Common Stock,drop: off the exchanges until July 2025,269.2,287.9,not on an exchange,NYSE,United States,9,0,40,2022-04-01,2026-03-30,528,473,0.1309,Off the exchanges until July 2025; about half the days missing
+Micro,CRNC,Cerence Inc. Common Stock,small-cap (above $300M),609.7,268.3,over300,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.01,
+Micro,CVEO,Civeo Corporation (Canada) Common Shares,small-cap (above $300M),324.3,287.7,over300,NYSE,(blank),49,0,0,2022-03-31,2026-03-30,1002,0,0.015,
+Micro,CZFS,Citizens Financial Services Inc. Common Stock,micro-cap,286.0,293.4,not on an exchange,Nasdaq,United States,46,0,3,2022-04-01,2026-03-30,981,20,0.0255,Off the exchanges until June 2022
+Micro,DBI,Designer Brands Inc. Class A Common Stock,small-cap (above $300M),504.9,264.6,over300,NYSE,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.018,
+Micro,DDD,3D Systems Corporation Common Stock,small-cap (above $300M),505.9,277.5,over300,NYSE,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.033,
+Micro,EVC,Entravision Communications Corporation Common Stock,micro-cap,282.0,274.1,over300,NYSE,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.0509,
+Micro,FHTX,Foghorn Therapeutics Inc. Common Stock,micro-cap,283.2,259.5,over300,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.017,
+Micro,FSBW,FS Bancorp Inc. Common Stock,micro-cap,277.0,293.3,micro,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.01,
+Micro,FSTR,L.B. Foster Company Common Stock,micro-cap,219.9,287.5,micro,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.014,
+Micro,GRRR,Gorilla Technology Group Inc. Ordinary shares,micro-cap,214.9,192.7,not on an exchange,Nasdaq,Taiwan,45,0,4,2022-07-14,2026-03-30,912,19,0.0198,"Prices start 2022-07-14, after its SPAC merger"
+Micro,JMSB,John Marshall Bancorp Inc. Common Stock,micro-cap,284.3,290.2,not on an exchange,Nasdaq,United States,48,0,1,2022-03-31,2026-03-30,999,3,0.017,Off the exchanges until April 2022
+Micro,JRVR,James River Group Holdings Inc. Common Stock,small-cap (above $300M),333.9,288.2,over300,Nasdaq,Bermuda,49,0,0,2022-03-31,2026-03-30,1002,0,0.026,
+Micro,KFS,Kingsway Financial Services Inc. Common Stock (DE),micro-cap,227.5,297.0,micro,NYSE,Canada,49,0,0,2022-03-31,2026-03-30,1002,0,0.031,
+Micro,LWAY,Lifeway Foods Inc. Common Stock,micro-cap,197.0,278.3,micro,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1001,1,0.039,
+Micro,LZM,Lifezone Metals Limited Ordinary Shares,drop: was a SPAC,468.8,287.6,SPAC,NYSE,Isle of Man,33,16,0,2022-03-31,2026-03-30,933,69,0.0901,SPAC until its merger; company prices start 2023-07-06
+Micro,MBI,MBIA Inc. Common Stock,small-cap (above $300M),358.2,290.8,over300,NYSE,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.02,$8 special dividend on 2023-12-26 corrected in cleaning
+Micro,MTLS,Materialise NV American Depositary Shares,small-cap (above $300M),356.2,283.5,over300,Nasdaq,Belgium,49,0,0,2022-03-31,2026-03-30,1002,0,0.041,
+Micro,NECB,NorthEast Community Bancorp Inc. Common Stock,micro-cap,250.1,330.2,micro,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.022,
+Micro,ORGO,Organogenesis Holdings Inc. Class A Common Stock,small-cap (above $300M),431.9,294.6,over300,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.034,
+Micro,OVID,Ovid Therapeutics Inc. Common Stock,micro-cap,144.4,278.3,micro,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.0659,
+Micro,PACK,Ranpak Holdings Corp Class A Common Stock,small-cap (above $300M),464.9,292.3,over300,NYSE,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.019,
+Micro,PINE,Alpine Income Property Trust Inc. Common Stock,micro-cap,226.2,271.6,micro,NYSE,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.025,REIT
+Micro,PNNT,PennantPark Investment Corporation Common Stock,drop: investment fund,432.4,286.0,over300,NYSE,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.048,Investment fund (BDC)
+Micro,PRLD,Prelude Therapeutics Incorporated Common Stock,micro-cap,209.3,193.4,over300,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.025,
+Micro,RCKY,Rocky Brands Inc. Common Stock,micro-cap,205.2,287.9,over300,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.003,
+Micro,RM,Regional Management Corp. Common Stock,small-cap (above $300M),308.6,298.4,over300,NYSE,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.006,
+Micro,RMNI,Rimini Street Inc. (DE) Common Stock,small-cap (above $300M),328.7,286.0,over300,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.048,
+Micro,RZLT,Rezolute Inc. Common Stock (NV),micro-cap,105.2,272.7,micro,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.038,
+Micro,SHMD,SCHMID Group N.V. Class A Ordinary Shares,drop: was a SPAC,147.0,304.7,SPAC,Nasdaq,Germany,23,25,1,2022-03-31,2026-03-30,807,195,0.1402,SPAC until its merger; company prices start 2024-05-01
+Micro,SITC,SITE Centers Corp. Common Stock,small-cap (above $300M),2630.9,278.1,over300,NYSE,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.02,REIT being wound up. Four special dividends and the Curbline spin-off corrected in cleaning
+Micro,SMRT,SmartRent Inc. Class A Common Stock,small-cap (above $300M),482.0,271.0,over300,NYSE,United States,47,0,2,2022-03-31,2026-03-30,1002,0,0.0519,Missing from two archive snapshots; its price file has every day
+Micro,TOI,The Oncology Institute Inc. Common Stock,micro-cap,136.4,279.7,over300,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.037,
+Micro,TOYO,TOYO Co. Ltd Ordinary Shares,drop: was a SPAC,192.2,280.3,SPAC,Nasdaq,Japan,21,23,5,2022-03-31,2026-03-30,720,282,0.1391,SPAC until its merger; company prices start 2024-07-02
+Micro,WEYS,Weyco Group Inc. Common Stock,micro-cap,286.1,305.1,micro,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.008,Two special dividends corrected in cleaning
+Micro,XPOF,Xponential Fitness Inc. Class A Common Stock,small-cap (above $300M),595.2,286.9,over300,NYSE,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.014,
+Micro,YSG,Yatsen Holding Limited American Depositary Shares each representing twenty (20) Class A Ordinary Shares,small-cap (above $300M),506.1,278.7,over300,NYSE,China,49,0,0,2022-03-31,2026-03-30,1002,0,0.0539,
+Large,AMGN,Amgen Inc. Common Stock,large-cap control,149014.5,188134.6,over300,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.0,
+Large,C,Citigroup Inc. Common Stock,large-cap control,118035.3,187649.5,over300,NYSE,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.007,
+Large,DIS,Walt Disney Company (The) Common Stock,large-cap control,186509.1,167089.8,over300,NYSE,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.005,
+Large,PFE,Pfizer Inc. Common Stock,large-cap control,162560.2,157965.6,over300,NYSE,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.012,
+Large,T,AT&T Inc.,large-cap control,137021.9,200986.7,over300,NYSE,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.014,
+Mega,AAPL,Apple Inc. Common Stock,large-cap control,2999860.7,3620809.6,over300,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.003,
+Mega,AMZN,Amazon.com Inc. Common Stock,large-cap control,1866116.4,2157182.3,over300,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.003,
+Mega,GOOGL,Alphabet Inc. Class A Common Stock,large-cap control,1895673.4,3308529.5,over300,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.002,
+Mega,META,Meta Platforms Inc. Class A Common Stock,large-cap control,1174897.3,1356803.0,over300,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.002,
+Mega,MSFT,Microsoft Corporation Common Stock,large-cap control,2907876.5,2665503.8,over300,Nasdaq,United States,49,0,0,2022-03-31,2026-03-30,1002,0,0.0,

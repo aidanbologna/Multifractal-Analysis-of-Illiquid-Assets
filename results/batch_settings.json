@@ -1,0 +1,16 @@
+{
+ "max_n": 930,
+ "s_max": 116,
+ "max_n_del": 911,
+ "s_max_del": 113,
+ "n_surr": 200,
+ "seed": 42,
+ "n_gauss": 1000,
+ "n_garch_sim": 200,
+ "q_min": -4.0,
+ "q_max": 4.0,
+ "n_q": 33,
+ "s_min": 15,
+ "poly_order": 2,
+ "q_core": 2.0
+}
