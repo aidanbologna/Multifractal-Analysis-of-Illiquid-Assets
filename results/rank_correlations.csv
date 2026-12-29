@@ -1,0 +1,29 @@
+sample,y,x,spearman,p,n
+81 sample companies,width,zero-return share (full series),0.001039231041286423,0.9926534170712102,81
+81 sample companies,width,zero-return share (930 window),0.002925165518646523,0.979323260708794,81
+81 sample companies,width,"median share price, 930 window (Table 2)",-0.11001642963380875,0.328207823216775,81
+81 sample companies,width,"mean share price, 930 window",-0.09735772357723577,0.38722698454103816,81
+81 sample companies,width,median month-end market cap,0.050993676603432694,0.6511939534435531,81
+81 sample companies,width,daily volatility,0.4138888888888888,0.0001226128578153081,81
+81 sample companies,width,Corwin-Schultz spread,0.25092592592592594,0.02385147216465095,81
+81 sample companies,width_core,zero-return share (full series),-0.007681272913856168,0.9457395064769881,81
+81 sample companies,width_core,zero-return share (930 window),-0.009159495118232932,0.9353180018634653,81
+81 sample companies,width_core,"median share price, 930 window (Table 2)",-0.04855492634972572,0.6668637783145007,81
+81 sample companies,width_core,"mean share price, 930 window",-0.039114724480578136,0.72882147113603,81
+81 sample companies,width_core,median month-end market cap,0.07850045167118339,0.48605373788749545,81
+81 sample companies,width_core,daily volatility,0.37034778681120145,0.0006660388983900348,81
+81 sample companies,width_core,Corwin-Schultz spread,0.20548780487804877,0.06571864458305499,81
+all 91,width,zero-return share (full series),0.0018559674627655223,0.9860695922328541,91
+all 91,width,zero-return share (930 window),0.0032973203876461767,0.9752538382002822,91
+all 91,width,"median share price, 930 window (Table 2)",-0.0853403620820671,0.42121795307077414,91
+all 91,width,"mean share price, 930 window",-0.07365822583213888,0.48775451406756903,91
+all 91,width,median month-end market cap,0.04357381748686096,0.6817205087643089,91
+all 91,width,daily volatility,0.3551202420767638,0.0005521184646360528,91
+all 91,width,Corwin-Schultz spread,0.20879120879120883,0.047016037928221045,91
+all 91,width_core,zero-return share (full series),-0.010641942189934497,0.9202513518408351,91
+all 91,width_core,zero-return share (930 window),-0.011269826928790675,0.915562929480869,91
+all 91,width_core,"median share price, 930 window (Table 2)",-0.03776890336430385,0.7222610335559648,91
+all 91,width_core,"mean share price, 930 window",-0.027791049530179968,0.7937105162149231,91
+all 91,width_core,median month-end market cap,0.06690555820990604,0.5286147309186106,91
+all 91,width_core,daily volatility,0.3268832616658704,0.0015641097220935435,91
+all 91,width_core,Corwin-Schultz spread,0.1764930721452461,0.09422355307685193,91
