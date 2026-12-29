@@ -1,0 +1,11 @@
+ticker,ex_date,dividend,reason
+CIX,2022-08-19,1.75,already corrected in cleaning
+CIX,2024-08-19,2.0,already corrected in cleaning
+CIX,2025-08-18,1.0,already corrected in cleaning
+MBI,2023-12-26,8.0,already corrected in cleaning
+SITC,2025-06-30,1.5,already corrected in cleaning
+SITC,2025-09-02,3.25,already corrected in cleaning
+SITC,2025-10-31,1.0,already corrected in cleaning
+SITC,2025-12-15,1.0,already corrected in cleaning
+WEYS,2024-11-18,2.26,already corrected in cleaning
+WEYS,2025-11-17,2.27,already corrected in cleaning

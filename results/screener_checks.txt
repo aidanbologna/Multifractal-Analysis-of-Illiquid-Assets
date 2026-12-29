@@ -1,0 +1,8 @@
+month-end snapshots: 49 (2022-03-31 .. 2026-03-31)
+group medians of the per-stock median month-end dollar volume: nano 56,104, micro 352,044, small 2,736,107, large 2,979,347,511
+group medians of the per-stock median month-end share volume: nano 26,239, micro 63,621, small 466,272, large 30,754,584
+group medians of the per-stock median month-end market cap: nano 36,681,315, micro 152,494,636, small 453,165,013, large 704,214,535,705
+March 31, 2022 companies with 0 < cap < $300M: 2355; not in the 2026-03-30 list under the same symbol: 1197 (50.8%); same symbol and name: 1333 (56.6%)
+of the 81 sample tickers, absent from the 2021-03-31 list: 23 (28.4%): AXIL BEAT BRAG BRFH CNVS CTM ELUT INKT LSTA MGLD NTRB NTRP POCI RLYB RNXT SCWO CZFS GRRR JMSB NECB SMRT TOI XPOF
+extreme days (|log return| > 0.3): 245; matched the screener's closes: 212; unconfirmed: 33 -> {'not listed on an exchange that day': 20, 'no snapshot for the day': 6, 'move differs': 4, 'filled day (no Fidelity close)': 3}
+SPACs: median absolute daily move before the merger 0.10%, after 3.14% (medians over the six)
